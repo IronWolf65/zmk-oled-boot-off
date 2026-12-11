@@ -1,0 +1,3 @@
+name: zmk-oled-boot-off
+build:
+  cmake: .
